@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 
 const destinations = [
-  { label: "Transformations", path: "/#accompl", section: "accompl" },
+  { label: "Business results", path: "/#accompl", section: "accompl" },
   { label: "Biography", path: "/biography/", section: "biography" },
   { label: "Perspectives", path: "/#insights", section: "insights" },
   { label: "Contact", path: "/#contact", section: "contact" }

@@ -8,22 +8,22 @@ const excerpts = [
   {
     start: 291, end: 317, time: "4:51",
     title: "Choose the problem before the tool",
-    description: "Define the operating problem and how you will measure it before investing in AI."
+    description: "Set a measure for the problem before buying a tool."
   },
   {
     start: 605, end: 644, time: "10:05",
     title: "Connect evidence to the asset",
-    description: "Bring inspection and reliability teams back to the same asset history before a decision is due."
+    description: "Give inspection and reliability teams the same equipment history."
   },
   {
     start: 784, end: 841, time: "13:04",
     title: "Keep the decision with people",
-    description: "Give reviewers the data and rationale behind an AI recommendation so they can judge it."
+    description: "Show reviewers which records support the recommendation."
   },
   {
     start: 927, end: 962, time: "15:27",
-    title: "Prove value on one use case",
-    description: "Measure the result of one change, then use the evidence to decide whether to expand."
+    title: "Start with one use case",
+    description: "Measure one change before expanding the rollout."
   }
 ] as const;
 
@@ -45,7 +45,7 @@ export function PodcastExcerpts({ fullVideo = false }: { fullVideo?: boolean }) 
         {fullVideo
           ? <h1 id="podcast-title">Beyond the AI hype</h1>
           : <h3 id="podcast-title">Beyond the AI hype</h3>}
-        <p>Kash Mohammed on how better data leads to better asset decisions.</p>
+        <p>Kash Mohammed on what to check before using AI in industrial inspections.</p>
       </header>
       <div className="podcast-layout">
         <div className="podcast-viewer">
@@ -70,7 +70,7 @@ export function PodcastExcerpts({ fullVideo = false }: { fullVideo?: boolean }) 
             )}
           </div>
           <div className="podcast-source">
-            {excerpt && <a href={`${podcast}&t=${excerpt.start}s`}>Open this moment on YouTube ↗</a>}
+            {excerpt && <a href={`${podcast}&t=${excerpt.start}s`}>Open excerpt on YouTube ↗</a>}
             {!fullVideo && <a href={watchPath}>Interview and takeaways ↗</a>}
             <a href={podcast}>Full interview on YouTube ↗</a>
           </div>

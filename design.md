@@ -2,14 +2,17 @@
 
 ## Positioning
 
-The homepage should read like a president’s briefing on how he grows and transforms businesses. Within the first screen, a board member, investor, customer, or journalist should find Kashif Mohammed’s name, his current role as **President of intelliSPEC**, and the scale of his prior **$500M P&L responsibility at S&P Global Commodity Insights, 2023–2025**. The portrait, role, and financial scope form one composition. Follow that opening with the decisions he led and the outcomes each source supports.
+The homepage should read like a president’s briefing on how he grows and transforms businesses. Within the first screen, a board member, investor, customer, or journalist should find Kashif Mohammed’s name, his current role as **President of intelliSPEC**, and his prior **upstream energy P&L responsibility at S&P Global Commodity Insights, 2023–2025**. The portrait, role, and financial scope form one composition. Keep exact nonpublic financial and operating figures and résumé PDFs out of the public export. Lead each case with what the business gained, then explain the decision and its context.
 
-The editorial themes are AI-enabled transformation, GSD through accountable execution, growth mindset through coaching, business transformation, and corporate strategy. Use financial stewardship, profitable SaaS growth, and board engagement as evidence of how Kash applies those priorities. Use the company announcement for the current appointment, the executive résumé for historical business results, and the Phoenix delivery records for the scope and status of its operating change.
+The editorial themes are AI-enabled transformation, GSD through accountable execution, growth mindset through coaching, business transformation, and corporate strategy. Use financial stewardship, profitable SaaS growth, and board engagement as evidence of how Kash applies those priorities. Use the company announcement for the current appointment, publicly cleared information for historical business results, and the Phoenix delivery records for the scope and status of its operating change.
 
 ## What the research changes
 
 | Reference | Application to this portfolio |
 | --- | --- |
+| [Siegel+Gale’s simplicity philosophy](https://www.siegelgale.com/in-search-of-simplicity-act-i/) and [plain-language guide](https://www.siegelgale.com/say-it-simpler/) | Lead with the current role and strongest evidence. Give biography, results, and interviews direct paths. Describe decisions in concrete terms and remove repeated claims. |
+| [ServiceNow’s Bill McDermott profile](https://www.servicenow.com/company/leadership/bill-mcdermott.html) | Follow the current title with quantified commercial outcomes. Keep each result tied to the relevant employer. |
+| [Autodesk’s Andrew Anagnost profile](https://www.autodesk.com/company/newsroom/corporate-info/executive-bios/andrew-anagnost) | Explain the subscription business decision and the value created. Put operating results before a list of roles. |
 | [Microsoft’s Satya Nadella profile](https://news.microsoft.com/source/exec/satya-nadella/) | Put the verified current title directly under the name. Write the biography around a few consequential business transitions, then cover earlier roles and education. |
 | [McKinsey’s research on CEO practices](https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-mindsets-and-practices-of-excellent-ceos) and [Spencer Stuart’s CEO succession research](https://www.spencerstuart.com/research-and-insight/leadership-for-a-complex-world-planning-for-the-ceo-of-the-future) | Show how Kash set direction, allocated capital, aligned teams, and engaged stakeholders. Attach each capability to a specific decision and its evidence. |
 | [Bessemer’s cloud company benchmarks](https://www.bvp.com/atlas/scaling-to-100-million) | Make ARR, retention, gross margin, and investment efficiency legible in context. Keep the company, metric definition, period where documented, and source beside the figure. |
@@ -19,22 +22,23 @@ The editorial themes are AI-enabled transformation, GSD through accountable exec
 
 ## Art direction
 
-Use the supplied portrait as the opening image. Compose it edge to edge with a controlled falloff into midnight navy behind the type. Give the name generous scale, the current title immediate prominence, and the $500M P&L one brass typographic focal point with source context beside it. On mobile, keep the title and P&L together near the top and crop the portrait independently. Give the first screen one main action, **Explore commercial results**, and a secondary biography link.
+Use a clean, warm-white executive cover with a dark, edge-to-edge portrait plane on the right. Give the name, current role, and prior P&L one clear reading order. Use Inter for display and body, with Instrument Serif reserved for large financial figures and feature headlines. Use midnight ink, warm white, neutral gray, and a burnt-orange accent.
 
-Alternate the dark cover, warm editorial pages, and full-width story photography. Use Instrument Serif for display type and Inter for evidence, controls, and body text. Use a restrained palette of midnight navy `#0A111D`, warm ivory `#F5F1E8`, slate `#172537`, and brushed brass `#C8A96B`. Use deep bronze `#73562B` on ivory. Give comparison figures tabular numerals where alignment matters. Use rules, margin, and type scale to distinguish sections. Use photographs and diagrams at the scale needed to explain their subject.
+Lead with the role and prior P&L scope. Follow with the commercial cases, the current mandate, and the operating model. Keep the executive biography accessible from the cover and navigation. Use image parallax, a brief consolidation reveal, and the explicitly controlled 3D cutaway to explain the stories. Keep the rest of the interface stable as readers move between sections.
 
 ## Homepage and biography
 
 | Section | Composition and content |
 | --- | --- |
-| Cover | Current presidency, portrait, business thesis, and historical P&L scope. Support the $500M figure with the S&P Global role, dates, and a résumé link. |
-| Commercial transformations | Pair S&P Global platform consolidation with the investment story and its reported revenue, cost, margin, and payback results. Present ABS Group’s subscription transformation with ARR, retention, and margin in the same company context. Attribute the earlier S&P Global AI-assisted delivery results to that initiative and its résumé source. |
-| Project Phoenix | Explain the expansion from inspection workflows into enterprise asset management. Show the asset foundation, responsible AI investment, and accountable delivery across the program. Use the platform roadmap, Asset Graph and intelliDOCS architecture, Spectra spend and quality design, and Phoenix delivery records. Describe implementation, approved design, and rollout at the level each source supports. |
+| Cover | Current presidency, portrait, and historical P&L scope with the S&P Global role and dates. |
+| Biography preview | Summarize the current presidency and consequential career transitions. Link immediately to the full biography. |
+| Commercial transformations | Pair S&P Global platform consolidation with the investment story and its qualitative revenue and cost outcomes. Describe ABS Group’s shift to subscriptions and attribute the earlier AI-assisted delivery outcomes to S&P Global. |
+| Project Phoenix | Lead with what teams built or approved and its rollout status. Then explain the expansion into enterprise asset management and the operating model. Use the platform roadmap, Asset Graph and intelliDOCS architecture, Spectra spend and quality design, and Phoenix delivery records. Describe implementation, approved design, and rollout at the level each source supports. |
 | AI-enabled transformation | Present Kash’s proprietary operating model through three public stages: define the business outcome, deliver in verifiable increments, and approve, release, and measure. Show AI-assisted preparation, delivery, and testing, with human approval and ownership explicit. Support the model with internal Phoenix records. Use a short operating scorecard covering lead time, quality, and adoption. |
 | Executive leadership | Make corporate strategy, business transformation, AI, GSD, and growth mindset visible as distinct leadership priorities. Show board engagement as part of the executive record. Link each row to a case or source. Put technical credentials in a secondary disclosure and keep the career chronology easy to reach. |
 | Perspectives | Give the Energy Year interview the dominant image and headline. Follow with two authored pieces on rollout and AI governance, each with a distinct takeaway. |
 | Contact | Give email first priority, with LinkedIn and scheduling close by. Use the same footer on both routes. |
-| Biography | Open with the same portrait treatment and a short third-person executive summary. Use a readable article column, a chapter index, and career sections organized by business mandate and contribution. Keep education, service, and the résumé available here. |
+| Biography | Open with the same portrait treatment and a short third-person executive summary. Use a readable article column, a chapter index, and career sections organized by business mandate and contribution. Keep education and service available here. |
 
 ## Interaction and production
 
@@ -46,7 +50,7 @@ Alternate the dark cover, warm editorial pages, and full-width story photography
 
 ## Review before release
 
-Review the first screen, Phoenix evidence, biography, and contact at 320, 390, 768, and 1440 pixels. Check that the title and P&L scope are visible together, headings and dates stay readable, and sticky navigation clears deep-link targets. Verify keyboard access, focus visibility, contrast, reduced motion, and the no-WebGL and no-JavaScript paths. Check the résumé and contact links and verify that every quantitative result retains its source and scope.
+Review the first screen, Phoenix evidence, biography, and contact at 320, 390, 768, and 1440 pixels. Check that the title and P&L scope are visible together, headings and dates stay readable, and sticky navigation clears deep-link targets. Verify keyboard access, focus visibility, contrast, reduced motion, and the no-WebGL and no-JavaScript paths. Check contact links and verify that the static export excludes résumé files and nonpublic metrics.
 
 ## Search and answer discovery
 

@@ -3,8 +3,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { phoenixPath, press, site, watchPath } from "../profile";
 
-const title = "Project Phoenix | Kash Mohammed’s AI-Enabled Transformation";
-const description = "How Kash Mohammed, President of intelliSPEC, is expanding inspection workflows into enterprise asset management through a shared asset record, governed AI, and evidence-led delivery.";
+const title = "Project Phoenix at intelliSPEC | Kash Mohammed";
+const description = "How intelliSPEC President Kash Mohammed uses a shared asset record and his AI-DLC model to expand inspection software into enterprise asset management.";
 
 export const metadata: Metadata = {
   title,
@@ -34,7 +34,7 @@ export default function PhoenixCaseStudy() {
       <header className="detail-intro">
         <p className="kicker">intelliSPEC · Executive case study</p>
         <h1>Project Phoenix</h1>
-        <p>{description}</p>
+        <p>Phoenix links inspection schedules and documents to the asset record. Teams built navigation and condition views behind rollout controls so they could test the changes before wider release.</p>
         <p className="source-note"><Link href="/biography/">Kashif (Kash) Mohammed</Link> · <a href={press}>President appointment announcement</a></p>
       </header>
       <figure className="story-visual detail-cover">
@@ -42,28 +42,28 @@ export default function PhoenixCaseStudy() {
         <figcaption>Illustrative field scene</figcaption>
       </figure>
       <div className="detail-copy">
+        <section aria-labelledby="phoenix-evidence">
+          <h2 id="phoenix-evidence">What teams built and approved</h2>
+          <dl className="detail-evidence">
+            <div><dt>Asset records</dt><dd>Teams built Asset Graph navigation and condition views behind rollout controls. Schedules and documents link to the asset.</dd></div>
+            <div><dt>Approved AI design</dt><dd>The design specifies spending limits, usage tracking, and tests for answer quality.</dd></div>
+            <div><dt>Documented release process</dt><dd>Teams document what a change must do and give reviewers automated test results before release.</dd></div>
+          </dl>
+          <p>These are implementation and approval milestones. Field adoption, rework, and time from finding to decision are the measures for a wider rollout.</p>
+        </section>
         <section aria-labelledby="phoenix-mandate">
           <h2 id="phoenix-mandate">Why I expanded the platform</h2>
-          <p>Once an inspector flags a finding, integrity and reliability teams have to decide whether to monitor it, investigate it, or intervene. That decision draws on the same asset’s inspection history, condition, schedule, and supporting documents. Fragmented tools leave teams to reconstruct that picture under time pressure.</p>
-          <p>I set the direction to expand intelliSPEC from inspection workflows into enterprise asset management. Phoenix brings that product strategy together with a delivery process for testing the changes and an approach to governing AI quality and cost.</p>
+          <p>When an inspector flags a finding, reliability and integrity teams decide whether to monitor, investigate, or repair the equipment. They lose time when its history, condition, and next inspection live in separate systems.</p>
+          <p>I chose to put those records under the asset, so teams can start with the equipment in front of them.</p>
         </section>
         <section aria-labelledby="phoenix-model">
           <h2 id="phoenix-model">How I lead the change</h2>
           <ol>
-            <li><strong>Define the decision.</strong> Name the owner, the workflow that needs to improve, and the evidence that would show the change is ready.</li>
-            <li><strong>Deliver a verifiable increment.</strong> Use AI to help assemble evidence and test changes. Scale the review to the risk and keep the acceptance criteria traceable.</li>
-            <li><strong>Review, release, and measure.</strong> People authorize release. Monitor adoption, reliability, and cost to decide what to scale or revise.</li>
+            <li><strong>Name the owner.</strong> Agree on the decision the change should improve and how to test it.</li>
+            <li><strong>Test small releases.</strong> Use AI to help assemble records and run tests. Require more checks for changes that carry more risk.</li>
+            <li><strong>Review before release.</strong> A person signs off. Track field use, reliability, and cost before expanding.</li>
           </ol>
           <Link className="inline-link" href="/#ai-dlc">Explore the operating model and 3D illustration <span aria-hidden="true">↗</span></Link>
-        </section>
-        <section aria-labelledby="phoenix-evidence">
-          <h2 id="phoenix-evidence">What the records support</h2>
-          <dl className="detail-evidence">
-            <div><dt>Integrated behind rollout controls</dt><dd>Asset Graph navigation and condition views were integrated. Inspection schedules and supporting documents link back to the asset.</dd></div>
-            <div><dt>Approved AI governance design</dt><dd>The design sets out spending limits, usage visibility, and answer-quality evaluation. Broader rollout depends on the evidence gathered during validation.</dd></div>
-            <div><dt>Documented release process</dt><dd>The process links changes to acceptance criteria and uses automated checks to give human reviewers evidence before release.</dd></div>
-          </dl>
-          <p>Program records substantiate these milestones. A field impact claim would require measured adoption, rework, or time from finding to decision after rollout.</p>
         </section>
         <Link className="action" href={watchPath}>Watch my EPC Conference interview <span aria-hidden="true">↗</span></Link>
       </div>

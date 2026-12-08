@@ -5,7 +5,7 @@ import { phoenixPath, podcast, podcastVideoId, site, watchPath } from "../../pro
 
 const title = "Beyond the AI Hype | Kash Mohammed Interview";
 const videoTitle = "Beyond the AI Hype: Smarter Asset Decisions Start with Better Data";
-const description = "Watch Kash Mohammed, President of intelliSPEC, on connecting inspection data, governing AI-assisted decisions, and proving value before scaling at the EPC Conference in Houston.";
+const description = "At Houston’s EPC Conference, intelliSPEC President Kash Mohammed discusses inspection records, how to review AI recommendations, and where to start a rollout.";
 
 export const metadata: Metadata = {
   title,
@@ -37,7 +37,7 @@ export default function IndustrialAIInterview() {
       <PodcastExcerpts fullVideo />
       <section className="detail-copy" aria-labelledby="interview-takeaways">
         <h2 id="interview-takeaways">What to take back to your team</h2>
-        <p>Choose a decision that better data could improve and define the operating measure before selecting a tool. Connect the evidence to the asset so inspection and reliability teams start from the same record. Require AI recommendations to explain their basis so people can judge them. Prove the workflow on one use case and use the result to decide where to expand.</p>
+        <p>Pick one decision your team makes often. Agree on how to measure it before buying a tool. Give reviewers the records behind each AI recommendation, then use the results of the first trial to decide whether to expand.</p>
         <Link className="inline-link" href={phoenixPath}>Read the Project Phoenix case study <span aria-hidden="true">↗</span></Link>
       </section>
     </main>

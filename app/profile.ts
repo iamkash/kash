@@ -1,4 +1,3 @@
-export const resume = "/Kash.M.Resume.pdf";
 export const press = "https://www.prnewswire.com/news-releases/intellispec-announces-kash-mohammed-as-president-to-lead-platform-evolution-302680722.html";
 export const phoenixPath = "/project-phoenix/";
 export const watchPath = "/watch/industrial-ai/";
@@ -12,11 +11,11 @@ export const site = "https://www.iamkash.info";
 export const profilePages = {
   "/": {
     title: "Kashif (Kash) Mohammed | President of intelliSPEC",
-    description: "Kashif (Kash) Mohammed is President of intelliSPEC. Explore his $500M upstream energy P&L responsibility at S&P Global and how he leads AI-enabled business transformation through Project Phoenix."
+    description: "Kashif (Kash) Mohammed is President of intelliSPEC. He previously oversaw the upstream energy P&L at S&P Global and leads Project Phoenix at intelliSPEC."
   },
   "/biography/": {
     title: "Kashif (Kash) Mohammed | Executive Biography",
-    description: "Executive biography of Kashif (Kash) Mohammed, President of intelliSPEC and founder of Calonji. Read about his $500M upstream energy P&L at S&P Global, SaaS growth at ABS Group, and AI-enabled operating model."
+    description: "Executive biography of Kashif (Kash) Mohammed, President of intelliSPEC and founder of Calonji. His career includes the upstream energy P&L at S&P Global and subscription growth at ABS Group."
   }
 } as const;
 

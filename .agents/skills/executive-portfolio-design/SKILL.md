@@ -11,9 +11,9 @@ Read [design.md](../../../design.md) and inspect the relevant route, assets, and
 
 - Start with the research decisions and page-by-page hierarchy in the design brief. Compose an identity-led cover and an editorial work index. Place commercial evidence beside the decisions it supports.
 
-- Lead with Kashif Mohammed’s verified role as President of intelliSPEC. Show the $500M P&L with its S&P Global upstream energy scope and timeframe.
+- Lead with Kashif Mohammed’s verified role as President of intelliSPEC. Show the prior S&P Global upstream energy P&L scope and timeframe. Keep nonpublic metrics and résumé PDFs out of the public export.
 - Build each transformation story around the initial operating problem, the decision Kash led, and the reported result. Use visual comparisons, editorial images, and a direct source link near the relevant metric.
-- Present Kash’s proprietary AI-enabled transformation operating model and describe the Phoenix implementation in business terms. Use internal AI-DLC records to substantiate the workflow. Identify the process baseline, what AI assists with, who approves each handoff, and how results inform the next investment. Attribute the S&P Global AI-assisted delivery metrics to the résumé as results from that earlier initiative.
+- Present Kash’s proprietary AI-enabled transformation operating model and describe the Phoenix implementation in business terms. Use internal AI-DLC records to substantiate the workflow. Identify the process baseline, what AI assists with, who approves each handoff, and how results inform the next investment. Attribute publicly cleared AI-assisted delivery outcomes to the earlier S&P Global initiative.
 
 ## Motion and media
 

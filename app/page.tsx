@@ -4,7 +4,7 @@ import { CredentialIcon } from "./components/credential-icon";
 import { PodcastExcerpts } from "./components/podcast-excerpts";
 import { PortfolioMotion } from "./components/portfolio-motion";
 import { StructuredProfile } from "./components/structured-profile";
-import { interview, linkedinArticle, phoenixPath, press, profileMetadata, resume, rolloutArticle } from "./profile";
+import { interview, linkedinArticle, phoenixPath, press, profileMetadata, rolloutArticle } from "./profile";
 
 export const metadata = profileMetadata("/");
 
@@ -19,32 +19,32 @@ const certifications = [
 const priorities = [
   {
     name: "Corporate strategy",
-    description: "I held responsibility for a $500M upstream energy P&L and a $20M annual IT budget at S&P Global. At intelliSPEC, I’m directing investment toward enterprise asset management for inspection, integrity, and compliance teams.",
-    source: "#about"
+    description: "I managed the upstream energy P&L and annual IT budget at S&P Global.",
+    source: "/biography/#sp-global"
   },
   {
     name: "Business transformation",
-    description: "At S&P Global, I backed the consolidation of more than 40 upstream energy platforms. The investment reached payback in 15 months and improved divisional EBITDA margin by 140 basis points.",
+    description: "At S&P Global, I consolidated upstream energy products after the merger to grow subscription revenue and reduce operating costs.",
     source: "#sp-case"
   },
   {
     name: "AI-enabled transformation",
-    description: "In Project Phoenix, I used my operating model to move review and testing earlier. Teams use AI to prepare, build, and test changes. People own the outcome and make the release decision.",
+    description: "In Phoenix, I moved testing and review earlier so teams could catch problems before release.",
     source: "#ai-dlc"
   },
   {
     name: "GSD",
-    description: "I give teams a clear outcome, an owner, and a definition of done. In Phoenix, that meant breaking the platform roadmap into changes teams could verify end to end, then using evidence to decide what was ready to advance.",
+    description: "In Phoenix, I broke the roadmap into smaller releases that teams could test from start to finish.",
     source: "#phoenix"
   },
   {
     name: "Growth mindset",
-    description: "At ABS Group, I used leadership forums, coaching cohorts, and operating goals to develop talent. My résumé reports a 25% increase in internal promotion rates and a 20% reduction in attrition.",
-    source: resume + "#page=3"
+    description: "I introduced coaching groups and leadership forums at ABS Group to develop and retain talent.",
+    source: "/biography/#abs-group"
   },
   {
     name: "Board & stakeholder engagement",
-    description: "I advised the S&P Global board on AI capital allocation and platform governance. At intelliSPEC, I use customer operating problems to guide investment priorities.",
+    description: "I advised the S&P Global board on where to invest in AI and how to oversee the platform.",
     source: "/biography/#leadership"
   }
 ] as const;
@@ -58,12 +58,12 @@ const companyMarks = {
 };
 
 const roles = [
-  { company: "intelliSPEC", mark: "intellispec", dates: "2026 – Present", title: "President", detail: "Lead the company’s growth strategy, platform investment, and expansion into enterprise asset management.", href: press },
-  { company: "PK Companies & PK Technology", mark: "pk-companies", dates: "Joined in 2025", title: "Vice President of Technology", detail: "Joined to advance intelliSPEC and extend digital field data capture, project visibility, and asset integrity workflows.", href: "/biography/#intellispec" },
-  { company: "Calonji", mark: "calonji", dates: "Founded in 2025", title: "Founder, CEO & CTO", detail: "Led company strategy and early go-to-market planning for MedAlly, a healthcare software platform.", href: "https://www.calonji.com/about" },
-  { company: "S&P Global · Commodity Insights", mark: "sp-global", dates: "2023 – 2025", title: "Vice President of Software Engineering and Acting CTO", detail: "Led post-merger integration and investment in a shared software platform that generated $30M in net-new revenue, as reported in my résumé.", href: "/biography/#sp-global" },
-  { company: "ABS Group · Nautical Systems", mark: "abs-group", dates: "2019 – 2023", title: "Global Head of Technology", detail: "Led the transition of fleet management products to subscription software and grew the maritime software portfolio.", href: "/biography/#abs-group" },
-  { company: "Mercury Insurance Group and ABS Nautical Systems", dates: "2007 – 2019", title: "Engineering and product leadership", detail: "Progressed from software architecture and insurance platforms to product and engineering leadership in maritime software.", href: "/biography/#early-career" }
+  { company: "intelliSPEC", mark: "intellispec", dates: "2026 – Present", title: "President", detail: "Lead growth and investment in enterprise asset management.", href: press },
+  { company: "PK Companies & PK Technology", mark: "pk-companies", dates: "Joined in 2025", title: "Vice President of Technology", detail: "Joined to develop intelliSPEC’s tools for field inspections and asset integrity.", href: "/biography/#intellispec" },
+  { company: "Calonji", mark: "calonji", dates: "Founded in 2025", title: "Founder, CEO & CTO", detail: "Set product strategy and planned the launch of MedAlly, a healthcare software product.", href: "https://www.calonji.com/about" },
+  { company: "S&P Global · Commodity Insights", mark: "sp-global", dates: "2023 – 2025", title: "Vice President of Software Engineering and Acting CTO", detail: "Led the integration of upstream energy software after the merger.", href: "/biography/#sp-global" },
+  { company: "ABS Group · Nautical Systems", mark: "abs-group", dates: "2019 – 2023", title: "Global Head of Technology", detail: "Moved fleet management products to subscriptions.", href: "/biography/#abs-group" },
+  { company: "Mercury Insurance Group and ABS Nautical Systems", dates: "2007 – 2019", title: "Engineering and product leadership", detail: "Worked on insurance systems before leading maritime software development.", href: "/biography/#early-career" }
 ] as const;
 
 export default function Home() {
@@ -74,16 +74,16 @@ export default function Home() {
       <section className="hero executive-hero" id="home" aria-labelledby="name">
         <div className="frame executive-cover">
           <div className="hero-copy">
-            <h1 id="name">Kashif<br />Mohammed</h1>
             <p className="kicker">President, intelliSPEC</p>
-            <p className="cover-thesis">I’m Kash. I lead industrial software businesses that help operators turn inspection evidence into timely, defensible decisions.</p>
+            <h1 id="name">Kashif <br />Mohammed</h1>
+            <p className="cover-thesis">I’m Kash. At intelliSPEC, we make software that helps industrial operators turn inspection findings into maintenance decisions.</p>
           </div>
           <div className="cover-proof" id="stats">
-            <div className="cover-primary"><strong>$500M</strong><span>Upstream energy P&amp;L responsibility</span></div>
-            <a href={resume + "#page=2"} className="cover-attribution">S&amp;P Global Commodity Insights · 2023–2025 <span aria-hidden="true">↗</span></a>
+            <p className="cover-remit">Upstream energy P&amp;L leadership</p>
+            <Link href="/biography/#sp-global" className="cover-attribution">S&amp;P Global Commodity Insights · 2023–2025 <span aria-hidden="true">↗</span></Link>
           </div>
           <div className="actions cover-actions">
-            <a className="action" href="#sp-case">Explore commercial results <span aria-hidden="true">↓</span></a>
+            <a className="action" href="#accompl">Business results <span aria-hidden="true">↓</span></a>
             <Link className="inline-link" href="/biography/">Executive biography <span aria-hidden="true">↗</span></Link>
           </div>
           <figure className="portrait executive-portrait">
@@ -95,52 +95,34 @@ export default function Home() {
       <section className="section transformations" id="accompl" aria-labelledby="impact-title">
         <div className="frame">
           <div className="transformation-opening">
-            <h2 id="impact-title">Business transformation</h2>
-            <nav aria-label="Explore the portfolio">
-              <a href="#sp-case">Commercial results <span aria-hidden="true">↓</span></a>
-              <a href="#phoenix">Project Phoenix <span aria-hidden="true">↓</span></a>
-              <a href="#ai-dlc">Operating model <span aria-hidden="true">↓</span></a>
-              <a href="#credentials">Leadership record <span aria-hidden="true">↓</span></a>
-            </nav>
+            <h2 id="impact-title">Business results</h2>
+            <p>Revenue growth, operating savings, and the decisions behind them.</p>
           </div>
           <article className="case-feature" id="sp-case">
             <div>
               <p className="kicker">S&amp;P Global · Post-merger integration</p>
-              <h3>One platform for the upstream energy portfolio</h3>
-              <p>I backed the consolidation of more than 40 upstream energy platforms into one subscription platform. The investment had to grow revenue and lower operating costs while keeping the business running.</p>
+              <h3>Subscription growth after the merger</h3>
+              <p>I backed moving upstream energy products onto a shared subscription platform. The consolidation grew revenue and lowered operating costs.</p>
               <Link className="inline-link" href="/biography/#sp-global">S&amp;P Global transformation <span aria-hidden="true">↗</span></Link>
             </div>
-            <figure className="consolidation" aria-label="More than 40 legacy platforms consolidated into one subscription platform, with payback in 15 months">
+            <figure className="consolidation" aria-label="Legacy platforms consolidated into one subscription platform">
               <div className="consolidation-flow" aria-hidden="true">
-                <div className="legacy-platforms">{Array.from({ length: 40 }, (_, index) => <i key={index} />)}</div>
+                <div className="legacy-platforms">{Array.from({ length: 12 }, (_, index) => <i key={index} />)}</div>
                 <div className="flow-arrow">→</div>
                 <div className="unified-platform"><span /></div>
               </div>
-              <div className="flow-caption"><span>40+ legacy platforms</span><span>One subscription platform</span></div>
-              <figcaption>
-                <div><strong>$30M</strong><span>Net-new revenue</span></div>
-                <div><strong>$4M</strong><span>Annual expense savings</span></div>
-                <div><strong>15 months</strong><span>Investment payback</span></div>
-                <div><strong>+140 bps</strong><span>Divisional EBITDA margin</span></div>
-              </figcaption>
-              <a className="inline-link" href={resume + "#page=2"}>Reported in executive résumé <span aria-hidden="true">↗</span></a>
+              <div className="flow-caption"><span>Legacy platforms</span><span>One subscription platform</span></div>
             </figure>
           </article>
           <div className="case-pair">
-            <article>
+            <article id="abs-case">
               <figure className="story-visual">
                 <Image src="/assets/transformations/maritime.webp" alt="" width={1200} height={800} />
                 <figcaption>Illustrative maritime scene</figcaption>
               </figure>
               <p className="kicker">ABS Group · Commercial growth</p>
-              <h3>Built a subscription business in maritime software</h3>
-              <dl className="story-results">
-                <div><dt>Annual recurring revenue</dt><dd>$10M</dd></div>
-                <div><dt>Net revenue retention</dt><dd>120%</dd></div>
-                <div><dt>Gross margin</dt><dd>75%</dd></div>
-              </dl>
-              <p>Moving the maritime portfolio to subscription software changed how the business earned revenue and kept customers. Product usage and customer feedback helped guide expansion.</p>
-              <a className="inline-link" href={resume + "#page=2"}>Reported in executive résumé <span aria-hidden="true">↗</span></a>
+              <h3>Subscription growth in maritime software</h3>
+              <p>I moved fleet management products to cloud subscriptions and used customer feedback and usage data to decide where to expand.</p>
               <Link className="inline-link" href="/biography/#abs-group">ABS Group transformation <span aria-hidden="true">↗</span></Link>
             </article>
             <article>
@@ -149,11 +131,18 @@ export default function Home() {
                 <figcaption>Illustrative industrial scene</figcaption>
               </figure>
               <p className="kicker">intelliSPEC · Growth strategy</p>
-              <h3>Turning inspection data into operating decisions</h3>
-              <p>As President, I’m expanding intelliSPEC from inspection workflows into enterprise asset management so operators can act on the evidence they collect.</p>
+              <h3>Beyond inspection software</h3>
+              <p>Inspection software tells teams what they found. I’m expanding intelliSPEC to help them manage the equipment those findings describe.</p>
               <a className="inline-link" href="#about">Current mandate <span aria-hidden="true">↓</span></a>
             </article>
           </div>
+          <article className="ai-proof" aria-labelledby="ai-proof-title">
+            <div>
+              <p className="kicker">S&amp;P Global · AI-assisted delivery</p>
+              <h3 id="ai-proof-title">Shorter software release cycles</h3>
+              <p>I introduced AI assistance into software delivery at S&amp;P Global. It helped teams release sooner and freed up development capacity.</p>
+            </div>
+          </article>
           <article className="phoenix-case" id="phoenix" aria-labelledby="phoenix-title">
             <header className="phoenix-cover">
               <figure className="phoenix-photo story-visual">
@@ -163,41 +152,41 @@ export default function Home() {
               <div className="phoenix-intro">
                 <p className="kicker">intelliSPEC · Business transformation</p>
                 <h2 id="phoenix-title">Project Phoenix</h2>
-                <p>I’m leading intelliSPEC’s expansion from inspection workflows into enterprise asset management. Project Phoenix connects the platform strategy, responsible AI, and the way teams deliver change.</p>
-                <a className="action" href="#phoenix-results">See the program evidence <span aria-hidden="true">↓</span></a>
+                <p>Inspection schedules and documents now link to the asset record. Teams built condition views and navigation behind rollout controls.</p>
+                <a className="action" href="#phoenix-results">See Phoenix milestones <span aria-hidden="true">↓</span></a>
                 <Link className="inline-link" href={phoenixPath}>Read the full case study <span aria-hidden="true">↗</span></Link>
               </div>
             </header>
             <div className="phoenix-body">
-              <div className="phoenix-lead">
-                <div>
-                  <h3>The business problem</h3>
-                  <p>An inspection gives operators a finding. To decide what to do next, they also need the asset’s history, supporting documents, condition, and inspection schedule. When those records live in different workflows, teams have to reconstruct the picture before they can act.</p>
-                </div>
-                <div>
-                  <h3>How I led the change</h3>
-                  <p>I set the direction for intelliSPEC to expand into enterprise asset management. Phoenix gives that strategy a shared asset foundation, an approach to governing AI quality and spend, and a delivery model that gives teams clear outcomes and requires evidence at each handoff.</p>
-                  <a className="inline-link" href="#ai-dlc">Explore the operating model <span aria-hidden="true">↓</span></a>
-                </div>
-              </div>
               <section className="phoenix-results" id="phoenix-results" aria-labelledby="phoenix-results-title">
-                <h3 id="phoenix-results-title">What the program records show</h3>
+                <h3 id="phoenix-results-title">What teams built and approved</h3>
                 <dl className="phoenix-tracks">
                   <div>
                     <dt>One asset record</dt>
-                    <dd>Inspection schedules and supporting documents are linked to the asset. Asset Graph navigation and condition views were integrated behind rollout controls.</dd>
+                    <dd>Teams linked schedules and documents to the asset and built Asset Graph navigation and condition views behind rollout controls.</dd>
                   </div>
                   <div>
                     <dt>AI quality and cost</dt>
-                    <dd>The approved design calls for spending limits, visibility into AI usage, and evaluation of answer quality. It defines how to govern expansion as evidence comes in.</dd>
+                    <dd>The approved design sets spending limits and specifies how to track usage and test answers.</dd>
                   </div>
                   <div>
-                    <dt>Accountable delivery</dt>
-                    <dd>The delivery process ties each change to a business outcome and acceptance criteria. Automated checks provide evidence for human review before release.</dd>
+                    <dt>Release checks</dt>
+                    <dd>Teams document what a change must do and run automated checks for reviewers before release.</dd>
                   </div>
                 </dl>
-                <p className="phoenix-evidence">Sources include the platform roadmap, asset architecture decisions, AI governance design, and the documented Phoenix delivery process.</p>
+                <p className="phoenix-evidence">The program records cover implementation and approvals. Measuring time from finding to decision requires field data after rollout.</p>
               </section>
+              <div className="phoenix-lead">
+                <div>
+                  <h3>The business problem</h3>
+                  <p>When inspection findings and equipment history sit in different systems, teams have to piece together the record before they can decide whether to monitor or repair the equipment.</p>
+                </div>
+                <div>
+                  <h3>How I led the change</h3>
+                  <p>I made the asset record the starting point. I also set rules for what AI can cost, how we check its answers, and who approves a release.</p>
+                  <a className="inline-link" href="#ai-dlc">Explore the operating model <span aria-hidden="true">↓</span></a>
+                </div>
+              </div>
             </div>
           </article>
         </div>
@@ -212,9 +201,9 @@ export default function Home() {
                 <h2 id="approach-title">AI-enabled transformation</h2>
               </div>
               <div className="approach-brief">
-                <p className="approach-lead">I start with a decision the business needs to make better.</p>
-                <p>In my proprietary operating model, AI helps teams gather evidence and test changes. A named owner decides whether the evidence supports release. I use adoption, reliability, and cost to decide where to invest next.</p>
-                <a className="inline-link" href="#phoenix-results">See the Phoenix program evidence <span aria-hidden="true">↑</span></a>
+                <p className="approach-lead">Who decides a change is ready?</p>
+                <p>In AI-DLC, my operating model for AI-enabled transformation, AI helps teams prepare and test changes. A person reviews the results and approves each release.</p>
+                <a className="inline-link" href="#phoenix-results">See Phoenix milestones <span aria-hidden="true">↑</span></a>
               </div>
             </header>
             <figure className="workflow-figure">
@@ -229,39 +218,26 @@ export default function Home() {
                 <canvas aria-hidden="true" />
               </div>
               <figcaption>
-                <div><strong>Inspection evidence</strong><span>Bring the inspection reading, asset history, and supporting records into one view.</span></div>
-                <div><strong>AI-assisted analysis</strong><span>Flag the anomaly and show which records support the recommendation.</span></div>
-                <div><strong>Human decision</strong><span>The engineer checks the evidence and decides whether to investigate, monitor, or intervene.</span></div>
+                <div><strong>Inspection evidence</strong><span>Open the reading and equipment history together.</span></div>
+                <div><strong>AI-assisted analysis</strong><span>AI flags the unusual reading and cites the records behind its recommendation.</span></div>
+                <div><strong>Human decision</strong><span>An engineer decides whether to investigate, monitor, or intervene.</span></div>
               </figcaption>
             </figure>
           </div>
-          <h3 className="workflow-example">How I run the transformation</h3>
+          <h3 className="workflow-example">How I run a release</h3>
           <dl className="approach-steps">
-            <div><dt>Define the business outcome</dt><dd>Tie each initiative to the platform strategy. Define the operating decision it should improve, who owns it, and what evidence will show that the change is ready.</dd></div>
-            <div><dt>Deliver in verifiable increments</dt><dd>Deliver a complete piece of business value at a time. Use AI to help teams prepare, build, and test it. Scale the review and acceptance evidence to the risk of the change.</dd></div>
-            <div><dt>Approve, release, and measure</dt><dd>Have people review the evidence and authorize release. Stage rollout where needed, then use adoption, reliability, and cost to decide where to invest next.</dd></div>
+            <div><dt>Set the goal</dt><dd>Name the owner and agree on how to tell whether the change works.</dd></div>
+            <div><dt>Test one change at a time</dt><dd>Use AI to help build and test it. Require more checks for higher-risk releases.</dd></div>
+            <div><dt>Review and roll out</dt><dd>Have the owner sign off. Start with a limited rollout when the risk warrants it.</dd></div>
           </dl>
           <div className="operating-measures">
-            <h3>How I judge the change</h3>
+            <h3>What I measure</h3>
             <dl>
-              <div><dt>Delivery</dt><dd>How long it takes to move from an agreed outcome to a verified change.</dd></div>
+              <div><dt>Delivery</dt><dd>Time from agreeing on a goal to passing the release checks.</dd></div>
               <div><dt>Quality</dt><dd>Defects after release, rollback rate, and the effort needed to verify changes.</dd></div>
-              <div><dt>Adoption</dt><dd>Whether teams use the workflow to make decisions, alongside the quality and cost of AI assistance.</dd></div>
+              <div><dt>Adoption</dt><dd>Whether teams use the change in the field. For AI, check answer quality and cost as well.</dd></div>
             </dl>
           </div>
-          <article className="ai-proof" aria-labelledby="ai-proof-title">
-            <div>
-              <p className="kicker">S&amp;P Global · AI-assisted delivery</p>
-              <h3 id="ai-proof-title">What AI-assisted delivery changed</h3>
-              <p>At S&amp;P Global, I embedded AI assistance in the software delivery process. That earlier initiative produced the results below, as reported in my executive résumé.</p>
-              <a className="inline-link" href={resume + "#page=2"}>Reported in executive résumé <span aria-hidden="true">↗</span></a>
-            </div>
-            <dl className="ai-results">
-              <div><dt>Increase in development velocity</dt><dd>40%</dd></div>
-              <div><dt>R&amp;D capacity freed</dt><dd>~$5M</dd></div>
-              <div><dt>Earlier revenue recognition per release</dt><dd>~30 days</dd></div>
-            </dl>
-          </article>
         </div>
       </section>
       <section className="section" id="core-comp" aria-labelledby="competencies-title">
@@ -280,7 +256,7 @@ export default function Home() {
             </dl>
             <details className="disclosure" id="skills">
               <summary>Technology leadership</summary>
-              <p>I oversee product and platform investment, AI governance, cybersecurity, and service reliability. I evaluate the work by customer adoption, operating cost, risk, and the results teams can measure.</p>
+              <p>I oversee spending on product development, cybersecurity, and service reliability, and set rules for how teams use AI.</p>
             </details>
           </div>
         </div>
@@ -293,11 +269,24 @@ export default function Home() {
           </div>
           <div>
             <h2 id="mandate-title">Growing intelliSPEC</h2>
-            <p>My mandate is to grow intelliSPEC into an enterprise software business for teams responsible for inspection, asset integrity, and compliance. I prioritize investments that help operators move faster from a finding to a maintenance decision.</p>
+            <p>I prioritize products that help inspection, integrity, and compliance teams decide which equipment needs attention and when.</p>
             <a href={press} className="inline-link">Appointment announcement <span aria-hidden="true">↗</span></a>
           </div>
         </div>
       </section>
+      <section className="profile-introduction" aria-labelledby="profile-introduction-title">
+        <div className="frame profile-introduction-grid">
+          <h2 id="profile-introduction-title">Executive biography</h2>
+          <div>
+            <p>I led the integration of S&amp;P Global’s upstream energy software after its merger and helped build a maritime subscription business at ABS Group.</p>
+            <div className="actions">
+              <Link className="inline-link" href="/biography/">Read the full biography <span aria-hidden="true">↗</span></Link>
+
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section className="section experience" id="credentials" aria-labelledby="experience-title">
         <div className="frame editorial">
           <div className="side-heading">
@@ -330,7 +319,7 @@ export default function Home() {
             <div>
               <p className="kicker">The Energy Year · Interview</p>
               <h3>Inspection to action</h3>
-              <p>Why the value of an inspection depends on what happens after a finding, and how to get the evidence to the people who decide what to do.</p>
+              <p>I spoke with The Energy Year about how industrial teams act on inspection findings.</p>
               <a className="inline-link" href={interview}>Read the interview <span aria-hidden="true">↗</span></a>
             </div>
           </article>
@@ -339,7 +328,7 @@ export default function Home() {
               <a className="writing-entry" href={rolloutArticle}>
                 <p className="kicker">intelliSPEC · Change management</p>
                 <h3>Roll out one unit first. Then the site.</h3>
-                <p>How to prove a new workflow with one crew before committing to a site-wide rollout.</p>
+                <p>How to test a change with one crew before introducing it across the site.</p>
                 <span className="writing-arrow" aria-hidden="true">↗</span>
               </a>
             </li>
@@ -347,7 +336,7 @@ export default function Home() {
               <a className="writing-entry" href={linkedinArticle}>
                 <p className="kicker">LinkedIn · AI governance</p>
                 <h3>No Citation, No Trust</h3>
-                <p>The approval tests I’d use to check sources, enforce permissions, and measure time recovered before expanding inspection AI.</p>
+                <p>Three checks before expanding inspection AI: citations, access permissions, and time saved.</p>
                 <span className="writing-arrow" aria-hidden="true">↗</span>
               </a>
             </li>
@@ -358,10 +347,10 @@ export default function Home() {
         <div className="frame">
           <header className="education-header">
             <h2 id="education-title">Education &amp; affiliations</h2>
-            <a className="inline-link" href={resume + "#page=3"}>View credentials in the résumé <span aria-hidden="true">↗</span></a>
+
           </header>
           <div className="education-degrees">
-            <h3 className="kicker">Academic path</h3>
+            <h3 className="kicker">Degrees</h3>
             <ol className="education-timeline">
               <li>
                 <div className="credential-milestone"><time dateTime="2005">2005</time><CredentialIcon kind="engineering" /></div>
