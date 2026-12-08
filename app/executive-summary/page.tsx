@@ -18,7 +18,7 @@ export default function ExecutiveSummary() {
           <p className="kicker">Executive summary</p>
           <h1>Kashif Mohammed</h1>
           <p className="brief-position">President, intelliSPEC</p>
-          <p>Leads intelliSPEC’s expansion into enterprise asset management. Previously held upstream energy P&amp;L responsibility at S&amp;P Global and moved fleet software to subscriptions at ABS Group.</p>
+          <p className="brief-intro">Leads intelliSPEC’s expansion into enterprise asset management. Previously held upstream energy P&amp;L responsibility at S&amp;P Global and moved fleet software to subscriptions at ABS Group.</p>
           <div className="actions brief-actions">
             <PrintSummary />
             <Link className="inline-link" href="/biography/">Full biography <span aria-hidden="true">↗</span></Link>

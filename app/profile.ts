@@ -1,4 +1,5 @@
 export const press = "https://www.prnewswire.com/news-releases/intellispec-announces-kash-mohammed-as-president-to-lead-platform-evolution-302680722.html";
+export const absConference = "https://www.abs-group.com/Brasil/Nautical-Systems-User-Conference-2021/";
 export const phoenixPath = "/project-phoenix/";
 export const watchPath = "/watch/industrial-ai/";
 export const podcastVideoId = "4xmJ2KfMhjM";

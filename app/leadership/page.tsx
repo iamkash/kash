@@ -61,10 +61,10 @@ const companyMarks = {
 };
 
 const roles = [
-  { company: "intelliSPEC", mark: "intellispec", dates: "2026 – Present", title: "President", detail: "Lead growth and investment in enterprise asset management.", href: press },
+  { company: "intelliSPEC", mark: "intellispec", dates: "2026 – Present", title: "President", detail: "Lead intelliSPEC’s expansion from inspection software into enterprise asset management.", href: press },
   { company: "PK Companies & PK Technology", mark: "pk-companies", dates: "Joined in 2025", title: "Vice President of Technology", detail: "Joined to develop intelliSPEC’s tools for field inspections and asset integrity.", href: "/biography/#intellispec" },
   { company: "Calonji", mark: "calonji", dates: "Founded in 2025", title: "Founder, CEO & CTO", detail: "Set product strategy and planned the launch of MedAlly, a healthcare software product.", href: "https://www.calonji.com/about" },
-  { company: "S&P Global · Commodity Insights", mark: "sp-global", dates: "2023 – 2025", title: "Vice President of Software Engineering and Acting CTO", detail: "Led the integration of upstream energy software after the merger.", href: "/biography/#sp-global" },
+  { company: "S&P Global · Commodity Insights", mark: "sp-global", dates: "2023 – 2025", title: "Vice President of Software Engineering and Acting CTO", detail: "Held upstream energy P&L responsibility and led software integration after the merger.", href: "/biography/#sp-global" },
   { company: "ABS Group · Nautical Systems", mark: "abs-group", dates: "2019 – 2023", title: "Global Head of Technology", detail: "Moved fleet management products to subscriptions.", href: "/biography/#abs-group" },
   { company: "Mercury Insurance Group and ABS Nautical Systems", dates: "2007 – 2019", title: "Engineering and product leadership", detail: "Worked on insurance systems before leading maritime software development.", href: "/biography/#early-career" }
 ] as const;
@@ -73,11 +73,43 @@ export default function Leadership() {
   return (
     <main id="main" tabIndex={-1} className="leadership-detail">
       <PortfolioMotion />
+      <section className="section experience" id="credentials" aria-labelledby="experience-title">
+        <div className="frame">
+          <header className="leadership-record-header">
+            <div>
+              <h1 id="experience-title">Leadership record</h1>
+              <p>Industrial software, upstream energy P&amp;L, and the shift to subscriptions.</p>
+            </div>
+            <div className="actions">
+              <Link className="action" href="/executive-summary/">Executive summary <span aria-hidden="true">↗</span></Link>
+              <Link className="inline-link" href="/biography/">Full biography <span aria-hidden="true">↗</span></Link>
+            </div>
+          </header>
+          <ol className="roles" role="list">
+            {roles.map((role) => (
+              <li key={role.company} className="role">
+                <div className="role-meta">
+                  <p>{role.company}</p>
+                  <span>{role.dates}</span>
+                </div>
+                <div className="role-description">
+                  <h3><a href={role.href}>{role.title} <span aria-hidden="true">↗</span></a></h3>
+                  <p>{role.detail}</p>
+                </div>
+                {"mark" in role && (
+                  <div className="role-mark">
+                    <Image className="role-company-logo" data-mark={role.mark} src={`/assets/affiliation-logos/${role.mark}.webp`} alt="" {...companyMarks[role.mark]} />
+                  </div>
+                )}
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
       <section className="section" id="core-comp" aria-labelledby="competencies-title">
         <div className="frame editorial">
           <div className="side-heading">
-            <p className="kicker">President, intelliSPEC</p>
-            <h1 id="competencies-title">Executive leadership</h1>
+            <h2 id="competencies-title">Leadership approach</h2>
           </div>
           <div>
             <dl className="priorities">
@@ -95,54 +127,39 @@ export default function Leadership() {
           </div>
         </div>
       </section>
-      <section className="section experience" id="credentials" aria-labelledby="experience-title">
-        <div className="frame editorial">
-          <div className="side-heading">
-            <h2 id="experience-title">Leadership record</h2>
-            <Link className="inline-link" href="/biography/">Read the biography <span aria-hidden="true">↗</span></Link>
-          </div>
-          <ol className="roles" role="list">
-            {roles.map((role) => (
-              <li key={role.company} className="role">
-                <div className="role-meta">
-                  <p>{role.company}</p><span>{role.dates}</span>
-                </div>
-                {"mark" in role && <Image className="role-company-logo" data-mark={role.mark} src={`/assets/affiliation-logos/${role.mark}.webp`} alt="" {...companyMarks[role.mark]} />}
-                <h3><a href={role.href}>{role.title} <span aria-hidden="true">↗</span></a></h3>
-                <p>{role.detail}</p>
-              </li>
-            ))}
-          </ol>
-        </div>
-      </section>
       <section className="section education-profile" id="education" aria-labelledby="education-title">
         <div className="frame">
           <header className="education-header">
             <h2 id="education-title">Education &amp; affiliations</h2>
-
           </header>
           <div className="education-degrees">
             <h3 className="kicker">Degrees</h3>
             <ol className="education-timeline">
               <li>
-                <div className="credential-milestone"><time dateTime="2005">2005</time><CredentialIcon kind="engineering" /></div>
-                <h4>BTech</h4>
+                <div className="credential-milestone">
+                  <h4>BTech</h4>
+                  <div className="credential-date"><time dateTime="2005">2005</time><CredentialIcon kind="engineering" /></div>
+                </div>
                 <p>Electronics and Communications Engineering</p>
                 <p className="credential-school">Jawaharlal Nehru Technological University</p>
               </li>
               <li>
-                <div className="credential-milestone"><time dateTime="2007">2007</time><CredentialIcon kind="education" /></div>
-                <h4>MS</h4>
+                <div className="credential-milestone">
+                  <h4>MS</h4>
+                  <div className="credential-date"><time dateTime="2007">2007</time><CredentialIcon kind="education" /></div>
+                </div>
                 <p>Computer Engineering</p>
                 <p className="credential-school">University of Houston–Clear Lake</p>
                 <Image className="credential-logo credential-logo-uhcl" src="/assets/affiliation-logos/uhcl.webp" alt="" width={317} height={72} />
               </li>
               <li className="education-mba">
-                <div className="credential-milestone"><time dateTime="2023">2023</time><CredentialIcon kind="business" /></div>
-                <h4>MBA</h4>
+                <div className="credential-milestone">
+                  <h4>MBA</h4>
+                  <div className="credential-date"><time dateTime="2023">2023</time><CredentialIcon kind="business" /></div>
+                </div>
                 <p>McCombs School of Business</p>
                 <p className="credential-school">The University of Texas at Austin</p>
-                <Image className="credential-logo credential-logo-mccombs" src="/assets/affiliation-logos/mccombs.webp" alt="" width={682} height={72} />
+                <Image className="credential-logo credential-logo-mccombs" src="/assets/affiliation-logos/mccombs.webp" alt="" width={783} height={99} />
               </li>
             </ol>
           </div>

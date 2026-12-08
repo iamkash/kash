@@ -22,7 +22,7 @@ The editorial themes are AI-enabled transformation, GSD through accountable exec
 
 ## Art direction
 
-Present the site as an editorial profile of an industrial software President. The first screen gives readers the name, role, current mandate, and an executive summary link. Follow it with a light P&L band and one lead story with a panoramic illustration. Keep the homepage still. Place delivery evidence on the Phoenix page and the interactive operating model on its own route.
+Present the site as an editorial profile of an industrial software President. The first screen gives readers the name, role, current mandate, and an executive summary link. Keep prior P&L scope inside the cover. Follow it with a compact Project Phoenix feature pairing one business decision with one illustrative image. Place the commercial results together below it. Keep the homepage still. Place delivery evidence on the Phoenix page and the interactive operating model on its own route.
 
 ### Typography
 
@@ -39,22 +39,25 @@ Use the bundled Inter variable font for the public website and its print summary
 
 The review found inconsistent font families across the homepage, biography, and executive summary and a five-line Phoenix heading at 320 px. The single-family system uses smaller display type for longer headings and a calmer reading rhythm between sections.
 
-### Color
+### Color and spacing
 
 | Role | Color and use |
 | --- | --- |
-| Warm paper | `#FBFAF7` for reading surfaces and text on dark fields |
-| Stone | `#EEEEE8` for the P&L band and quiet section transitions |
-| Ink | `#151817` for primary text on light surfaces |
-| Deep navy | `#101C23` for the portrait cover and `#111918` for dark supporting surfaces |
-| Secondary text | `#4A524D` on light surfaces and `#D1DCE1` on dark surfaces |
-| Burnt copper | `#8C3B19` for links, labels, and visible focus on light surfaces |
-| Soft copper | `#F2AB77` for accents and focus on dark surfaces |
-| Neutral divider | `#CECEC3` for rules and light structural separation |
+| Warm paper | `#FAF8F4` for reading surfaces and text on dark fields |
+| Stone | `#F0EBE3` for the biography masthead, leadership section, executive-summary surround, and evidence panels |
+| Ink | `#182428` for primary text on light surfaces |
+| Deep navy | `#101C23` for the portrait cover, contact area, and media surfaces |
+| Raised navy | `#1A2B35` for selected stages and controls inside the dark 3D viewer |
+| Secondary text | `#4C5657` on light surfaces and `#D8E0E3` on dark surfaces |
+| Burnt copper | `#83422E` for links, labels, and focus on light surfaces |
+| Soft copper | `#EFB699` for accents and focus within dark surfaces |
+| Neutral divider | `#D8D0C4` for rules and light structural separation |
 
-The existing base palette works. Standardize the roles before adding colors. Start with one accent per composition and a clear type hierarchy. Use a neutral button on the dark portrait cover and a navy button on light reading surfaces. Give links a visible underline or another noncolor cue. Keep thin dividers out of the role of communicating status.
+Use a common responsive gutter and four spacing roles in `app/portfolio.css`: section, chapter, panel, and row. Keep article prose near 68 characters per line. Let portraits, case images, and media use the wider frame where that helps the reader. Keep the executive summary on a compact paper surface, with the portrait beside the name and full-width supporting text on phones. Its print layout uses the page as the paper surface.
 
-Measured contrast is about **7.30:1** for burnt copper on paper, **6.55:1** for burnt copper on stone, and **9.24:1** for soft copper on the dark supporting surface. Check actual rendered text against its background, especially where imagery or gradients are involved. Use at least **4.5:1** for normal text and **3:1** for large text. [WCAG contrast guidance](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html)
+Use a navy primary action on light surfaces and a paper action on the dark cover. Give links a visible underline or another noncolor cue. Thin dividers provide structure; pair status indicators with text.
+
+Measured contrast is **7.11:1** for burnt copper on paper, **6.36:1** for burnt copper on stone, and **9.75:1** for soft copper on navy. Check rendered text where imagery or gradients are involved. Use at least **4.5:1** for normal text and **3:1** for large text. [WCAG contrast guidance](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html)
 
 ## Homepage and biography
 

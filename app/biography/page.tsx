@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { PortfolioMotion } from "../components/portfolio-motion";
 import { StructuredProfile } from "../components/structured-profile";
-import { interview, linkedinArticle, phoenixPath, press, profileMetadata } from "../profile";
+import { absConference, interview, linkedinArticle, phoenixPath, press, profileMetadata } from "../profile";
 
 export const metadata = profileMetadata("/biography/");
 
@@ -44,7 +44,7 @@ export default function Biography() {
 
         <section id="intellispec">
           <h2>Leading intelliSPEC</h2>
-          <p>Kash joined PK Companies and PK Technology as Vice President of Technology in 2025. intelliSPEC named him president in February 2026 to grow the business beyond inspection and compliance into industrial asset management.</p>
+          <p>Kash joined PK Companies and PK Technology as Vice President of Technology in 2025. intelliSPEC announced his appointment as President on February 5, 2026, citing more than 20 years of experience in enterprise transformation. His mandate was to grow the business beyond inspection and compliance into industrial asset management.</p>
           <p>In an interview with The Energy Year, he explained how giving reliability and integrity teams the inspection findings and equipment history together can help them respond sooner.</p>
           <p className="source-note"><a href={press}>intelliSPEC appointment announcement</a> · <a href={interview}>Interview with The Energy Year</a></p>
         </section>
@@ -67,7 +67,7 @@ export default function Biography() {
           <h2>Maritime software at ABS Group</h2>
           <p>Kash became Global Head of Technology for Nautical Systems development in 2019. He moved fleet management products to cloud subscriptions and used usage data to decide where to expand. He also introduced leadership forums and coaching groups.</p>
           <p>Earlier, he led maritime software development through E-Business International, working on vessel performance, fleet operations, classification, and survey planning. The ABS Nautical Systems Global User Conference listed him among its speakers.</p>
-          <p className="source-note"><a href="https://events.hubilo.com/21st-annual-nautical-systems-global-user-conference/register">ABS conference speaker roster</a></p>
+          <p className="source-note"><a href={absConference}>ABS Group’s 2021 Nautical Systems conference</a></p>
         </section>
 
         <section id="calonji">
