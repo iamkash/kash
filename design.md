@@ -22,21 +22,21 @@ The editorial themes are AI-enabled transformation, GSD through accountable exec
 
 ## Art direction
 
-Use a clean, warm-white executive cover with a dark, edge-to-edge portrait plane on the right. Give the name, current role, and prior P&L one clear reading order. Use Inter for display and body, with Instrument Serif reserved for large financial figures and feature headlines. Use midnight ink, warm white, neutral gray, and a burnt-orange accent.
+Use a continuous dark portrait cover with an Instrument Serif name and a light band directly below it for prior P&L scope. Open the lead case with a panoramic illustration and keep the supporting commercial stories on warm white. Give the name, current role, and prior P&L one clear reading order. Use Inter for display and body, with Instrument Serif reserved for large financial figures and feature headlines. Use midnight ink, warm white, neutral gray, and a burnt-orange accent.
 
-Lead with the role and prior P&L scope. Follow with the commercial cases, the current mandate, and the operating model. Keep the executive biography accessible from the cover and navigation. Use image parallax, a brief consolidation reveal, and the explicitly controlled 3D cutaway to explain the stories. Keep the rest of the interface stable as readers move between sections.
+Keep the homepage still and concise. Lead with the role and prior P&L scope. Feature the business problem behind Project Phoenix in an editorial story with an illustrative image, then explain the commercial decisions at S&P Global and ABS Group. Use the leadership statement and featured interview to show how Kash makes investment decisions. Use the executive summary as the primary action. Place implementation evidence on the Phoenix case page, the interactive cutaway on the AI-DLC operating model page, and credentials on the leadership page.
 
 ## Homepage and biography
 
 | Section | Composition and content |
 | --- | --- |
 | Cover | Current presidency, portrait, and historical P&L scope with the S&P Global role and dates. |
-| Biography preview | Summarize the current presidency and consequential career transitions. Link immediately to the full biography. |
+| Leadership approach | Summarize how Kash judges product investments. Link to the biography, career record, and education. |
 | Commercial transformations | Pair S&P Global platform consolidation with the investment story and its qualitative revenue and cost outcomes. Describe ABS Group’s shift to subscriptions and attribute the earlier AI-assisted delivery outcomes to S&P Global. |
 | Project Phoenix | Lead with what teams built or approved and its rollout status. Then explain the expansion into enterprise asset management and the operating model. Use the platform roadmap, Asset Graph and intelliDOCS architecture, Spectra spend and quality design, and Phoenix delivery records. Describe implementation, approved design, and rollout at the level each source supports. |
 | AI-enabled transformation | Present Kash’s proprietary operating model through three public stages: define the business outcome, deliver in verifiable increments, and approve, release, and measure. Show AI-assisted preparation, delivery, and testing, with human approval and ownership explicit. Support the model with internal Phoenix records. Use a short operating scorecard covering lead time, quality, and adoption. |
 | Executive leadership | Make corporate strategy, business transformation, AI, GSD, and growth mindset visible as distinct leadership priorities. Show board engagement as part of the executive record. Link each row to a case or source. Put technical credentials in a secondary disclosure and keep the career chronology easy to reach. |
-| Perspectives | Give the Energy Year interview the dominant image and headline. Follow with two authored pieces on rollout and AI governance, each with a distinct takeaway. |
+| Perspectives | Lead with the featured interview and its practical takeaway. Play the video and excerpts on their dedicated page. |
 | Contact | Give email first priority, with LinkedIn and scheduling close by. Use the same footer on both routes. |
 | Biography | Open with the same portrait treatment and a short third-person executive summary. Use a readable article column, a chapter index, and career sections organized by business mandate and contribution. Keep education and service available here. |
 

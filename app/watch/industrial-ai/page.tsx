@@ -32,12 +32,12 @@ const video = {
 
 export default function IndustrialAIInterview() {
   return (
-    <main className="frame section detail-page" id="main">
+    <main className="frame section detail-page" id="main" tabIndex={-1}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(video).replace(/</g, "\u003c") }} />
       <PodcastExcerpts fullVideo />
       <section className="detail-copy" aria-labelledby="interview-takeaways">
-        <h2 id="interview-takeaways">What to take back to your team</h2>
-        <p>Pick one decision your team makes often. Agree on how to measure it before buying a tool. Give reviewers the records behind each AI recommendation, then use the results of the first trial to decide whether to expand.</p>
+        <h2 id="interview-takeaways">Questions to ask before investing in AI</h2>
+        <p>Which operating decision should improve? What evidence will a reviewer see before acting on a recommendation? Agree on the baseline and the test for expansion before funding a wider rollout.</p>
         <Link className="inline-link" href={phoenixPath}>Read the Project Phoenix case study <span aria-hidden="true">↗</span></Link>
       </section>
     </main>

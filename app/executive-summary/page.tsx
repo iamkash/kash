@@ -12,13 +12,13 @@ export const metadata: Metadata = {
 
 export default function ExecutiveSummary() {
   return (
-    <main id="main" className="frame executive-brief">
+    <main id="main" tabIndex={-1} className="frame executive-brief">
       <header className="brief-header">
         <div>
           <p className="kicker">Executive summary</p>
           <h1>Kashif Mohammed</h1>
           <p className="brief-position">President, intelliSPEC</p>
-          <p>Industrial software executive with prior upstream energy P&amp;L responsibility at S&amp;P Global and experience moving energy and maritime software to subscriptions.</p>
+          <p>Leads intelliSPEC’s expansion into enterprise asset management. Previously held upstream energy P&amp;L responsibility at S&amp;P Global and moved fleet software to subscriptions at ABS Group.</p>
           <div className="actions brief-actions">
             <PrintSummary />
             <Link className="inline-link" href="/biography/">Full biography <span aria-hidden="true">↗</span></Link>
@@ -31,6 +31,10 @@ export default function ExecutiveSummary() {
         <h2 id="brief-record">Selected business transformations</h2>
         <dl className="brief-record">
           <div>
+            <dt>intelliSPEC</dt>
+            <dd>Made a shared asset record the basis for expanding beyond inspections. Project Phoenix linked schedules and documents to the asset and built condition views behind rollout controls.</dd>
+          </div>
+          <div>
             <dt>S&amp;P Global</dt>
             <dd>Led post-merger integration of upstream energy software. Consolidated products on a shared subscription platform to support revenue growth and lower operating costs.</dd>
           </div>
@@ -38,16 +42,12 @@ export default function ExecutiveSummary() {
             <dt>ABS Group</dt>
             <dd>Moved fleet management software to cloud subscriptions and used customer feedback and product usage to decide where to expand.</dd>
           </div>
-          <div>
-            <dt>intelliSPEC</dt>
-            <dd>Expanding from inspection software into enterprise asset management. With Project Phoenix, teams linked inspection schedules and documents to a shared asset record and built condition views behind rollout controls.</dd>
-          </div>
         </dl>
       </section>
 
       <section className="brief-section" aria-labelledby="brief-leadership">
-        <h2 id="brief-leadership">How he leads change</h2>
-        <p>His AI-DLC operating model uses AI to help test changes and assigns release approval to a named person. Before expanding inspection AI, he calls for traceable answers, access controls, and a measure of time saved.</p>
+        <h2 id="brief-leadership">Investment and oversight</h2>
+        <p>He evaluates expansion against adoption, operating cost, reliability, and risk. His AI-DLC model names a person to approve each release. For inspection AI, he checks answer sources, access controls, and time saved before expanding.</p>
       </section>
 
       <section className="brief-section" aria-labelledby="brief-education">

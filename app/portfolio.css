@@ -186,7 +186,7 @@ h3 { font-size: clamp(1.65rem, 3vw, 2.5rem); }
   gap: 1.5rem clamp(1.75rem, 6vw, 6rem);
   align-items: end;
 }
-.approach-intro h2 {
+.approach-intro h1 {
   max-width: 14ch;
   margin-top: .65rem;
   font-size: clamp(2.6rem, 5.5vw, 5.3rem);
@@ -239,6 +239,7 @@ h3 { font-size: clamp(1.65rem, 3vw, 2.5rem); }
   box-shadow: inset 0 2px var(--gold);
 }
 .workflow-example { margin-top: 2rem; }
+.operating-approach h2 { font: 400 clamp(1.65rem, 3vw, 2.5rem)/.98 var(--serif); letter-spacing: normal; }
 .approach-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-block: .85rem 2rem; border-block: 1px solid #ffffff42; }
 .approach-steps > div { padding: 1.05rem clamp(.65rem, 2vw, 2rem); }
 .approach-steps > div:first-child { padding-left: 0; }
@@ -246,13 +247,13 @@ h3 { font-size: clamp(1.65rem, 3vw, 2.5rem); }
 .approach-steps dt { font: 400 clamp(1.7rem, 3vw, 2.5rem)/1 var(--serif); }
 .approach-steps dd { margin-top: .55rem; }
 .operating-measures { color: var(--ink); background: var(--paper); padding: clamp(1.05rem, 3vw, 2.2rem); margin-bottom: 1.25rem; }
-.operating-measures h3 { margin-bottom: .9rem; }
+.operating-measures h2 { margin-bottom: .9rem; }
 .operating-measures dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.1rem; }
 .operating-measures dt { font-weight: 650; }
 .operating-measures dd { margin-top: .2rem; color: var(--muted); font-size: .9rem; }
 .ai-proof { padding: clamp(1.25rem, 4vw, 3.25rem); color: var(--paper); background: #172537; }
 .ai-proof .kicker { color: var(--gold); }
-.ai-proof h3 { margin: .55rem 0 .7rem; }
+.ai-proof h2 { margin: .55rem 0 .7rem; }
 .ai-proof p:not(.kicker) { color: var(--on-dark); max-width: 51ch; }
 .ai-proof a:focus-visible { outline-color: var(--gold); }
 
@@ -443,7 +444,7 @@ h3 { font-size: clamp(1.65rem, 3vw, 2.5rem); }
   .biography-nav .kicker { grid-column: 1 / -1; }
   .side-heading { position: static; }
   .approach-intro, .approach-steps, .operating-measures dl { grid-template-columns: minmax(0, 1fr); }
-  .approach-intro h2 { max-width: none; }
+  .approach-intro h1 { max-width: none; }
   .podcast-layout, .workflow-figure figcaption { grid-template-columns: minmax(0, 1fr); }
   .workflow-figure figcaption div + div { border-left: 0; border-top: 1px solid #ffffff35; }
   .approach-steps > div { padding-inline: 0; }
@@ -497,4 +498,85 @@ h3 { font-size: clamp(1.65rem, 3vw, 2.5rem); }
   .brief-header h1 { font-size: 30pt; }
   .brief-section { margin-top: 13pt; padding-top: 8pt; break-inside: avoid; }
   .brief-section h2 { font-size: 15pt; }
+}
+
+/* Homepage editorial layout */
+.executive-home .executive-hero { background: #101c23; color: var(--paper); }
+.executive-home .executive-cover {
+  grid-template-columns: minmax(0, 56%);
+  grid-template-areas: "identity" "actions";
+  min-height: clamp(35rem, 76svh, 49rem);
+  gap: 1.85rem;
+}
+.executive-home .executive-hero h1 {
+  font: 400 clamp(5rem, 9.7vw, 10rem)/.79 var(--serif);
+  letter-spacing: -.038em;
+  margin-block: 1.55rem 1.75rem;
+}
+.executive-home .executive-portrait { inset-inline-start: 42%; background: #101c23; }
+.executive-home .executive-portrait img { object-position: center top; }
+.executive-home .executive-portrait::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #101c23, #101c23a6 11%, transparent 42%);
+}
+.executive-home .hero-copy .kicker { color: var(--gold); }
+.executive-home .cover-thesis { color: var(--on-dark); max-width: 35ch; }
+.executive-home .cover-actions .action { background: var(--paper); color: var(--ink); }
+.executive-home .cover-actions .action:hover { background: var(--gold); }
+.executive-home .cover-actions a:focus-visible { outline-color: var(--gold); }
+.home-remit { background: var(--cream); border-bottom: 1px solid var(--line); }
+.home-remit-inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto; align-items: center; gap: .75rem 2rem; padding-block: 1.1rem; }
+.home-remit-inner p { display: grid; gap: .1rem; }
+.home-remit-inner p span { color: var(--muted); font-size: .85rem; }
+.home-work, .home-perspectives, .home-profile { padding-block: clamp(3rem, 7vw, 6.25rem); }
+.home-work h2, .home-profile h2, .home-perspectives h2 { font-size: clamp(2.15rem, 4.2vw, 4rem); }
+.home-feature-copy, .home-profile-grid, .home-perspectives {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: 1.5rem clamp(2rem, 6vw, 6rem);
+}
+.home-feature-heading { margin-bottom: clamp(1.25rem, 3vw, 2.4rem); }
+.home-feature-heading h2 { font: 400 clamp(3.1rem, 7.2vw, 7.25rem)/.95 var(--serif); letter-spacing: -.035em; margin-top: .55rem; }
+.home-feature-art img { width: 100%; aspect-ratio: 2.65; object-fit: cover; object-position: center 53%; }
+.home-feature-art figcaption { margin-top: .45rem; font-size: .75rem; color: var(--muted); }
+.home-feature-copy { align-items: start; margin-top: clamp(1.25rem, 4vw, 3rem); }
+.home-feature-lead { font: 400 clamp(1.9rem, 3.9vw, 3.3rem)/1.02 var(--serif); max-width: 22ch; }
+.home-feature-copy div > p, .home-profile-grid p, .home-perspectives-copy p:not(.kicker) { color: var(--muted); max-width: 54ch; }
+.home-feature-copy .actions { margin-top: .65rem; }
+.home-perspectives-copy h2 { margin-block: .55rem 1rem; }
+.home-business { margin-top: clamp(3rem, 7vw, 6rem); }
+.home-business h2 { font-size: clamp(1.85rem, 3.4vw, 3.15rem); margin-bottom: 1.4rem; }
+.home-business-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem clamp(2rem, 7vw, 7rem); }
+.home-business-grid article { border-top: 1px solid var(--line); padding-top: 1.3rem; }
+.home-business-grid h3 { margin-block: .55rem .7rem; max-width: 23ch; }
+.home-business-grid p:not(.kicker) { color: var(--muted); max-width: 52ch; }
+.home-business-grid .inline-link, .home-perspectives-copy .inline-link { margin-top: .55rem; }
+.home-profile { background: var(--cream); }
+.home-profile-grid { align-items: start; }
+.home-profile-grid .actions { margin-top: .7rem; }
+.home-interview-poster { width: min(100%, 28rem); justify-self: center; overflow: hidden; border-radius: .35rem; }
+.home-interview-poster img { width: 100%; }
+.home-reading { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: .6rem 1.5rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .85rem; }
+
+.leadership-detail h1 { font-size: clamp(2.4rem, 5.5vw, 5rem); }
+.biography-copy .consolidation, .operating-approach .ai-proof { margin-top: 1.5rem; }
+
+@media (max-width: 47rem) {
+  .executive-home .executive-cover {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "identity" "actions" "portrait";
+    min-height: 0;
+    padding-block: 2.75rem 0;
+    gap: 1.25rem;
+  }
+  .executive-home .executive-hero h1 { font-size: clamp(4rem, 15vw, 7rem); margin-block: 1.25rem; }
+  .executive-home .executive-portrait { position: relative; inset: auto; grid-area: portrait; z-index: auto; margin-inline: -1.25rem; }
+  .executive-home .executive-portrait img { aspect-ratio: 1.55; object-position: center 25%; }
+  .executive-home .executive-portrait::after { background: linear-gradient(180deg, #101c23, transparent 32%); }
+  .home-feature-copy, .home-business-grid, .home-profile-grid, .home-perspectives, .home-remit-inner { grid-template-columns: minmax(0, 1fr); }
+  .home-feature-art img { aspect-ratio: 1.5; }
+  .home-interview-poster { justify-self: start; }
 }

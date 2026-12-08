@@ -22,7 +22,7 @@ export function PortfolioMotion() {
         const portrait = document.querySelector(".executive-portrait img");
         const timeline = document.querySelector(".roles");
         const artwork = document.querySelector<HTMLElement>(".mandate-art");
-        if (window.scrollY < 8 && !window.location.hash) {
+        if (portrait && window.scrollY < 8 && !window.location.hash) {
           gsap.from(".hero-copy > *, .cover-proof, .cover-actions", {
             y: 12,
             duration: .68,
@@ -43,11 +43,12 @@ export function PortfolioMotion() {
         for (const figure of gsap.utils.toArray<HTMLElement>(".story-visual, .interview-image")) {
           parallax(figure.querySelector("img"), figure, 7);
         }
-        gsap.fromTo(".legacy-platforms i", { scale: .72, opacity: .55 }, {
+        const consolidation = document.querySelector(".consolidation");
+        if (consolidation) gsap.fromTo(".legacy-platforms i", { scale: .72, opacity: .55 }, {
           scale: 1, opacity: 1, stagger: .015, ease: "power2.out",
-          scrollTrigger: { trigger: ".consolidation", start: "top 84%", once: true }
+          scrollTrigger: { trigger: consolidation, start: "top 84%", once: true }
         });
-        gsap.to(timeline, {
+        if (timeline) gsap.to(timeline, {
           "--progress": 1, ease: "none",
           scrollTrigger: { trigger: timeline, start: "top 65%", end: "bottom 65%", scrub: .25 }
         });

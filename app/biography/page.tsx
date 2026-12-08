@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { PortfolioMotion } from "../components/portfolio-motion";
 import { StructuredProfile } from "../components/structured-profile";
 import { interview, linkedinArticle, phoenixPath, press, profileMetadata } from "../profile";
 
@@ -7,18 +8,19 @@ export const metadata = profileMetadata("/biography/");
 
 export default function Biography() {
   return (
-    <main id="main">
+    <main id="main" tabIndex={-1}>
       <StructuredProfile path="/biography/" />
+      <PortfolioMotion />
       <header className="biography-header">
         <div className="frame biography-cover">
           <div>
             <p className="kicker">Executive biography</p>
             <h1>Kashif Mohammed</h1>
-            <p className="biography-position">President of intelliSPEC and founder of Calonji.</p>
-            <p>At S&amp;P Global, he led post-merger integration for upstream energy software, with responsibility for the portfolio’s P&amp;L.</p>
+            <p className="biography-position">President, intelliSPEC</p>
+            <p>He leads intelliSPEC’s expansion into enterprise asset management. At S&amp;P Global, he held upstream energy P&amp;L responsibility and led post-merger software integration.</p>
             <div className="actions">
               <Link className="action" href="/executive-summary/">One-page executive summary <span aria-hidden="true">↗</span></Link>
-              <Link className="inline-link" href="/#credentials">Leadership experience <span aria-hidden="true">↗</span></Link>
+              <Link className="inline-link" href="/leadership/#credentials">Leadership experience <span aria-hidden="true">↗</span></Link>
             </div>
           </div>
           <figure className="biography-portrait">
@@ -51,6 +53,14 @@ export default function Biography() {
           <h2>P&amp;L and integration at S&amp;P Global</h2>
           <p>From 2023 to 2025, Mohammed served as Vice President of Software Engineering and acting CTO for the upstream energy portfolio within Commodity Insights. He managed the upstream energy P&amp;L and annual IT budget and led a global engineering team through post-merger integration.</p>
           <p>He brought legacy products onto a shared subscription platform to support subscription growth and reduce operating costs.</p>
+            <figure className="consolidation" aria-label="Legacy platforms consolidated into one subscription platform">
+              <div className="consolidation-flow" aria-hidden="true">
+                <div className="legacy-platforms">{Array.from({ length: 12 }, (_, index) => <i key={index} />)}</div>
+                <div className="flow-arrow">→</div>
+                <div className="unified-platform"><span /></div>
+              </div>
+              <div className="flow-caption"><span>Legacy platforms</span><span>One subscription platform</span></div>
+            </figure>
         </section>
 
         <section id="abs-group">
@@ -73,8 +83,8 @@ export default function Biography() {
         </section>
 
         <section id="leadership">
-          <h2>How he leads</h2>
-          <p>Mohammed weighs product investments against revenue, operating cost, reliability, and risk. He assigns an owner, sets a goal for the launch, and checks whether customers use the product after release.</p>
+          <h2>Investment and oversight</h2>
+          <p>Mohammed weighs product investments against revenue potential, operating cost, reliability, and risk. He names an owner, agrees on what success would look like, and uses customer adoption and operating results to decide whether to expand.</p>
           <p>In his writing on industrial AI, he argues that inspectors should be able to open the records an answer cites before acting on it.</p>
           <p className="source-note"><a href={linkedinArticle}>No Citation, No Trust: The Standard for Inspection AI</a></p>
         </section>
@@ -83,7 +93,7 @@ export default function Biography() {
           <h2>What is Project Phoenix at intelliSPEC?</h2>
           <p>Project Phoenix is intelliSPEC’s effort to put inspection schedules, condition, and supporting documents on a shared asset record.</p>
           <p>Phoenix uses Mohammed’s proprietary AI-DLC model. AI helps teams test changes, and a person signs off before release.</p>
-          <p className="source-note"><Link href={phoenixPath}>Project Phoenix case study</Link> · <Link href="/#ai-dlc">AI-enabled transformation operating model</Link></p>
+          <p className="source-note"><Link href={phoenixPath}>Project Phoenix case study</Link> · <Link href="/operating-model/">AI-enabled transformation operating model</Link></p>
         </section>
 
         <section id="education">

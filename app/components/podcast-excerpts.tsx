@@ -49,7 +49,7 @@ export function PodcastExcerpts({ fullVideo = false }: { fullVideo?: boolean }) 
       </header>
       <div className="podcast-layout">
         <div className="podcast-viewer">
-          <div className="podcast-player" ref={player} tabIndex={-1} aria-label={excerpt?.title ?? "Podcast video"}>
+          <div className="podcast-player" role="group" ref={player} tabIndex={-1} aria-label={excerpt?.title ?? "Podcast video"}>
             {excerpt || fullVideo ? (
               <iframe
                 key={excerpt?.start ?? "full-video"}

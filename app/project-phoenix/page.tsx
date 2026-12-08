@@ -28,12 +28,12 @@ const article = {
 
 export default function PhoenixCaseStudy() {
   return (
-    <main id="main" className="frame section detail-page">
+    <main id="main" tabIndex={-1} className="frame section detail-page">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(article).replace(/</g, "\u003c") }} />
       <header className="detail-intro">
         <p className="kicker">intelliSPEC · Executive case study</p>
         <h1>Project Phoenix</h1>
-        <p>Phoenix links inspection schedules and documents to the asset record. Teams built navigation and condition views behind rollout controls so they could test the changes before wider release.</p>
+        <p>To expand intelliSPEC beyond inspection software, I chose a shared asset record as the foundation. Phoenix links schedules and documents to that record and gives teams a way to test new condition views before a wider rollout.</p>
         <p className="source-note"><Link href="/biography/">Kashif (Kash) Mohammed</Link> · <a href={press}>President appointment announcement</a></p>
       </header>
       <figure className="story-visual detail-cover">
@@ -43,16 +43,16 @@ export default function PhoenixCaseStudy() {
       <div className="detail-copy">
         <section aria-labelledby="phoenix-evidence">
           <h2 id="phoenix-evidence">What teams built and approved</h2>
-          <p>These milestones are drawn from internal project records.</p>
+          <p>Internal project records document these delivery milestones and design approvals.</p>
           <dl className="detail-evidence">
             <div><dt>Asset records</dt><dd>Teams built Asset Graph navigation and condition views behind rollout controls. Schedules and documents link to the asset.</dd></div>
             <div><dt>Approved AI design</dt><dd>The design specifies spending limits, usage tracking, and tests for answer quality.</dd></div>
             <div><dt>Documented release process</dt><dd>Teams document what a change must do and give reviewers automated test results before release.</dd></div>
           </dl>
-          <p>To assess the effect of a wider rollout, the team would measure field adoption, rework, and time from finding to decision.</p>
+          <p>A decision to expand would need evidence of field adoption, rework, and the time from finding to decision. Those measures are still open in this case study.</p>
         </section>
         <section aria-labelledby="phoenix-mandate">
-          <h2 id="phoenix-mandate">Why I expanded the platform</h2>
+          <h2 id="phoenix-mandate">The business decision</h2>
           <p>When an inspector flags a finding, reliability and integrity teams decide whether to monitor, investigate, or repair the equipment. They lose time when its history, condition, and next inspection live in separate systems.</p>
           <p>I chose to put those records under the asset, so teams can start with the equipment in front of them.</p>
         </section>
@@ -63,7 +63,7 @@ export default function PhoenixCaseStudy() {
             <li><strong>Test small releases.</strong> Use AI to help assemble records and run tests. Require more checks for changes that carry more risk.</li>
             <li><strong>Review before release.</strong> A person signs off. Track field use, reliability, and cost before expanding.</li>
           </ol>
-          <Link className="inline-link" href="/#ai-dlc">Explore the operating model and 3D illustration <span aria-hidden="true">↗</span></Link>
+          <Link className="inline-link" href="/operating-model/">Explore the operating model and 3D illustration <span aria-hidden="true">↗</span></Link>
         </section>
         <Link className="action" href={watchPath}>Watch my EPC Conference interview <span aria-hidden="true">↗</span></Link>
       </div>
