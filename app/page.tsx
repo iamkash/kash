@@ -43,9 +43,9 @@ const priorities = [
     source: "/biography/#abs-group"
   },
   {
-    name: "Board & stakeholder engagement",
-    description: "I advised the S&P Global board on where to invest in AI and how to oversee the platform.",
-    source: "/biography/#leadership"
+    name: "AI investment & oversight",
+    description: "Before expanding inspection AI, I look for traceable answers, appropriate access controls, and time saved in the field.",
+    source: linkedinArticle
   }
 ] as const;
 
@@ -83,8 +83,8 @@ export default function Home() {
             <Link href="/biography/#sp-global" className="cover-attribution">S&amp;P Global Commodity Insights · 2023–2025 <span aria-hidden="true">↗</span></Link>
           </div>
           <div className="actions cover-actions">
-            <a className="action" href="#accompl">Business results <span aria-hidden="true">↓</span></a>
-            <Link className="inline-link" href="/biography/">Executive biography <span aria-hidden="true">↗</span></Link>
+            <Link className="action" href="/executive-summary/">Executive summary <span aria-hidden="true">↗</span></Link>
+            <a className="inline-link" href="#accompl">Business results <span aria-hidden="true">↓</span></a>
           </div>
           <figure className="portrait executive-portrait">
             <Image src="/assets/portrait-cover.webp" alt="Kashif Mohammed" width={1200} height={1200} preload />
@@ -96,13 +96,13 @@ export default function Home() {
         <div className="frame">
           <div className="transformation-opening">
             <h2 id="impact-title">Business results</h2>
-            <p>Revenue growth, operating savings, and the decisions behind them.</p>
+            <p>Post-merger integration, subscription strategy, and expansion into asset management.</p>
           </div>
           <article className="case-feature" id="sp-case">
             <div>
               <p className="kicker">S&amp;P Global · Post-merger integration</p>
-              <h3>Grew subscription revenue and reduced operating costs after the merger</h3>
-              <p>I backed moving upstream energy products onto a shared subscription platform.</p>
+              <h3>A shared subscription platform after the merger</h3>
+              <p>I backed consolidating upstream energy products to grow subscription revenue and reduce operating costs.</p>
               <Link className="inline-link" href="/biography/#sp-global">S&amp;P Global transformation <span aria-hidden="true">↗</span></Link>
             </div>
             <figure className="consolidation" aria-label="Legacy platforms consolidated into one subscription platform">
@@ -139,8 +139,8 @@ export default function Home() {
           <article className="ai-proof" aria-labelledby="ai-proof-title">
             <div>
               <p className="kicker">S&amp;P Global · AI-assisted delivery</p>
-              <h3 id="ai-proof-title">Shorter software release cycles</h3>
-              <p>I introduced AI assistance into software delivery at S&amp;P Global. It helped teams release sooner and freed up development capacity.</p>
+              <h3 id="ai-proof-title">AI assistance in software delivery</h3>
+              <p>I introduced AI assistance into software delivery at S&amp;P Global to reduce release lead time and free up development capacity.</p>
             </div>
           </article>
           <article className="phoenix-case" id="phoenix" aria-labelledby="phoenix-title">
@@ -166,7 +166,7 @@ export default function Home() {
                     <dd>Teams linked schedules and documents to the asset and built Asset Graph navigation and condition views behind rollout controls.</dd>
                   </div>
                   <div>
-                    <dt>AI quality and cost</dt>
+                    <dt>AI quality and cost design</dt>
                     <dd>The approved design sets spending limits and specifies how to track usage and test answers.</dd>
                   </div>
                   <div>
@@ -250,7 +250,7 @@ export default function Home() {
               {priorities.map(({ name, description, source }) => (
                 <div key={name}>
                   <dt>{name}</dt>
-                  <dd>{description} <a className="competency-evidence" href={source} aria-label={`Evidence for ${name}`}>Evidence <span aria-hidden="true">↗</span></a></dd>
+                  <dd>{description} <a className="competency-evidence" href={source} aria-label={`Related work for ${name}`}>Related work <span aria-hidden="true">↗</span></a></dd>
                 </div>
               ))}
             </dl>

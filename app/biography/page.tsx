@@ -15,8 +15,9 @@ export default function Biography() {
             <p className="kicker">Executive biography</p>
             <h1>Kashif Mohammed</h1>
             <p className="biography-position">President of intelliSPEC and founder of Calonji.</p>
-            <p>At S&amp;P Global, he led upstream energy software integration after the merger, growing subscription revenue and reducing operating costs.</p>
+            <p>At S&amp;P Global, he led post-merger integration for upstream energy software, with responsibility for the portfolio’s P&amp;L.</p>
             <div className="actions">
+              <Link className="action" href="/executive-summary/">One-page executive summary <span aria-hidden="true">↗</span></Link>
               <Link className="inline-link" href="/#credentials">Leadership experience <span aria-hidden="true">↗</span></Link>
             </div>
           </div>
@@ -49,7 +50,7 @@ export default function Biography() {
         <section id="sp-global">
           <h2>P&amp;L and integration at S&amp;P Global</h2>
           <p>From 2023 to 2025, Mohammed served as Vice President of Software Engineering and acting CTO for the upstream energy portfolio within Commodity Insights. He managed the upstream energy P&amp;L and annual IT budget and led a global engineering team through post-merger integration.</p>
-          <p>Consolidating legacy products onto a shared subscription platform grew revenue and lowered operating costs. He also advised the board on AI investment and platform oversight.</p>
+          <p>He brought legacy products onto a shared subscription platform to support subscription growth and reduce operating costs.</p>
         </section>
 
         <section id="abs-group">

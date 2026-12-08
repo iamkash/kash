@@ -23,7 +23,6 @@ const article = {
   url: site + phoenixPath,
   image: site + "/assets/transformations/phoenix.webp",
   author: { "@type": "Person", "@id": site + "/#kashif-mohammed", name: "Kashif (Kash) Mohammed", url: site + "/biography/" },
-  citation: press,
   mainEntityOfPage: site + phoenixPath
 };
 
@@ -44,12 +43,13 @@ export default function PhoenixCaseStudy() {
       <div className="detail-copy">
         <section aria-labelledby="phoenix-evidence">
           <h2 id="phoenix-evidence">What teams built and approved</h2>
+          <p>These milestones are drawn from internal project records.</p>
           <dl className="detail-evidence">
             <div><dt>Asset records</dt><dd>Teams built Asset Graph navigation and condition views behind rollout controls. Schedules and documents link to the asset.</dd></div>
             <div><dt>Approved AI design</dt><dd>The design specifies spending limits, usage tracking, and tests for answer quality.</dd></div>
             <div><dt>Documented release process</dt><dd>Teams document what a change must do and give reviewers automated test results before release.</dd></div>
           </dl>
-          <p>These are implementation and approval milestones. Field adoption, rework, and time from finding to decision are the measures for a wider rollout.</p>
+          <p>To assess the effect of a wider rollout, the team would measure field adoption, rework, and time from finding to decision.</p>
         </section>
         <section aria-labelledby="phoenix-mandate">
           <h2 id="phoenix-mandate">Why I expanded the platform</h2>
