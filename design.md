@@ -22,9 +22,39 @@ The editorial themes are AI-enabled transformation, GSD through accountable exec
 
 ## Art direction
 
-Use a continuous dark portrait cover with an Instrument Serif name and a light band directly below it for prior P&L scope. Open the lead case with a panoramic illustration and keep the supporting commercial stories on warm white. Give the name, current role, and prior P&L one clear reading order. Use Inter for display and body, with Instrument Serif reserved for large financial figures and feature headlines. Use midnight ink, warm white, neutral gray, and a burnt-orange accent.
+Present the site as an editorial profile of an industrial software President. The first screen gives readers the name, role, current mandate, and an executive summary link. Follow it with a light P&L band and one lead story with a panoramic illustration. Keep the homepage still. Place delivery evidence on the Phoenix page and the interactive operating model on its own route.
 
-Keep the homepage still and concise. Lead with the role and prior P&L scope. Feature the business problem behind Project Phoenix in an editorial story with an illustrative image, then explain the commercial decisions at S&P Global and ABS Group. Use the leadership statement and featured interview to show how Kash makes investment decisions. Use the executive summary as the primary action. Place implementation evidence on the Phoenix case page, the interactive cutaway on the AI-DLC operating model page, and credentials on the leadership page.
+### Typography
+
+Use the bundled Inter variable font for the public website and its print summary. Use system-ui and sans-serif as load fallbacks. Build distinction with size, weight, spacing, and the contrast between the dark cover and warm reading surfaces.
+
+| Role | Inter treatment |
+| --- | --- |
+| Homepage name | 660 weight, close tracking, and a two-line composition that leaves the portrait clear. Use the largest type on this element. |
+| Biography and executive summary names | Around 650 weight. Fit the name to the available column and use a separate print scale for the one-page summary. |
+| Feature display | Around 650 weight. Scale long headings to fit roughly three lines on narrow phones and use natural phrase breaks. |
+| Section headings | Around 650 weight. Keep the size below the cover name and lead feature. |
+| Body and introductions | 400–500 weight, usually 16–18 px for prose and 18–22 px for short introductions. Keep paragraphs near 45–65 characters per line with line height around 1.55–1.7. |
+| Labels, controls, dates, and sources | 400–700 weight according to emphasis. Use sentence case for controls and sources, with tracked uppercase reserved for short company or role labels. |
+
+The review found inconsistent font families across the homepage, biography, and executive summary and a five-line Phoenix heading at 320 px. The single-family system uses smaller display type for longer headings and a calmer reading rhythm between sections.
+
+### Color
+
+| Role | Color and use |
+| --- | --- |
+| Warm paper | `#FBFAF7` for reading surfaces and text on dark fields |
+| Stone | `#EEEEE8` for the P&L band and quiet section transitions |
+| Ink | `#151817` for primary text on light surfaces |
+| Deep navy | `#101C23` for the portrait cover and `#111918` for dark supporting surfaces |
+| Secondary text | `#4A524D` on light surfaces and `#D1DCE1` on dark surfaces |
+| Burnt copper | `#8C3B19` for links, labels, and visible focus on light surfaces |
+| Soft copper | `#F2AB77` for accents and focus on dark surfaces |
+| Neutral divider | `#CECEC3` for rules and light structural separation |
+
+The existing base palette works. Standardize the roles before adding colors. Start with one accent per composition and a clear type hierarchy. Use a neutral button on the dark portrait cover and a navy button on light reading surfaces. Give links a visible underline or another noncolor cue. Keep thin dividers out of the role of communicating status.
+
+Measured contrast is about **7.30:1** for burnt copper on paper, **6.55:1** for burnt copper on stone, and **9.24:1** for soft copper on the dark supporting surface. Check actual rendered text against its background, especially where imagery or gradients are involved. Use at least **4.5:1** for normal text and **3:1** for large text. [WCAG contrast guidance](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html)
 
 ## Homepage and biography
 
@@ -35,7 +65,7 @@ Keep the homepage still and concise. Lead with the role and prior P&L scope. Fea
 | Commercial transformations | Pair S&P Global platform consolidation with the investment story and its qualitative revenue and cost outcomes. Describe ABS Group’s shift to subscriptions and attribute the earlier AI-assisted delivery outcomes to S&P Global. |
 | Project Phoenix | Lead with what teams built or approved and its rollout status. Then explain the expansion into enterprise asset management and the operating model. Use the platform roadmap, Asset Graph and intelliDOCS architecture, Spectra spend and quality design, and Phoenix delivery records. Describe implementation, approved design, and rollout at the level each source supports. |
 | AI-enabled transformation | Present Kash’s proprietary operating model through three public stages: define the business outcome, deliver in verifiable increments, and approve, release, and measure. Show AI-assisted preparation, delivery, and testing, with human approval and ownership explicit. Support the model with internal Phoenix records. Use a short operating scorecard covering lead time, quality, and adoption. |
-| Executive leadership | Make corporate strategy, business transformation, AI, GSD, and growth mindset visible as distinct leadership priorities. Show board engagement as part of the executive record. Link each row to a case or source. Put technical credentials in a secondary disclosure and keep the career chronology easy to reach. |
+| Executive leadership | Show P&L, commercial transformation, AI oversight, execution, and leadership development through distinct decisions. Include board engagement where a source supports the claim. Link each row to a case or source. Put technical credentials in a secondary disclosure and keep the career chronology easy to reach. |
 | Perspectives | Lead with the featured interview and its practical takeaway. Play the video and excerpts on their dedicated page. |
 | Contact | Give email first priority, with LinkedIn and scheduling close by. Use the same footer on both routes. |
 | Biography | Open with the same portrait treatment and a short third-person executive summary. Use a readable article column, a chapter index, and career sections organized by business mandate and contribution. Keep education and service available here. |
@@ -44,7 +74,7 @@ Keep the homepage still and concise. Lead with the role and prior P&L scope. Fea
 
 - Use GSAP ScrollTrigger for restrained parallax inside image frames and a reveal that explains the legacy-to-subscription consolidation visual. Add deliberate focus and hover feedback to links. Keep native scrolling and direct anchor navigation.
 - Use the Blender and Three.js scene to explain the operating model. Use an illustrative industrial pump cutaway to show inspection evidence, AI-assisted analysis, and human decision-making. Reveal the impeller and shaft during analysis, then reassemble the pump and highlight the maintenance decision. Keep stage labels and explanations in HTML. Load the renderer when the scene is in view and provide the matching poster for reduced motion, unavailable WebGL, or a failed load. [W3C guidance on interaction animation](https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions.html)
-- Use the supplied portrait for identity. Use generated imagery for illustrative industrial scenes with an on-page label. If short Grok-generated video is used, pair it with a poster and playback controls and keep it outside the opening’s critical loading path.
+- Use the supplied portrait for identity. Use generated imagery for illustrative industrial scenes with an on-page label. If short Grok-generated video is used, pair it with a poster and playback controls and keep it outside the opening’s critical loading path. Grok Imagine is an option when available. [Grok Imagine video documentation](https://docs.x.ai/developers/models/grok-imagine-video)
 - Preserve static export, existing deep links, and search metadata. Use descriptive titles, headings, and link text, consistent Person profile data, and readable HTML for every important claim. [Google Search SEO starter guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide)
 - Target good Core Web Vitals at the 75th percentile once field data is available: LCP at or below 2.5 seconds, INP at or below 200 ms, and CLS at or below 0.1. Use local measurements to catch regressions before release. [Web Vitals](https://web.dev/articles/vitals)
 
