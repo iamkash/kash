@@ -2,14 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.iamkash.info/</loc>
-    <lastmod>2025-04-25</lastmod> 
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.iamkash.info/biography.html</loc>
-    <lastmod>2025-04-25</lastmod> 
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://www.iamkash.info/biography/</loc>
   </url>
-</urlset> 
+  <url>
+    <loc>https://www.iamkash.info/project-phoenix/</loc>
+  </url>
+  <url>
+    <loc>https://www.iamkash.info/watch/industrial-ai/</loc>
+  </url>
+</urlset>
