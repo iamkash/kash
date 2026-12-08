@@ -101,8 +101,8 @@ export default function Home() {
           <article className="case-feature" id="sp-case">
             <div>
               <p className="kicker">S&amp;P Global · Post-merger integration</p>
-              <h3>Subscription growth after the merger</h3>
-              <p>I backed moving upstream energy products onto a shared subscription platform. The consolidation grew revenue and lowered operating costs.</p>
+              <h3>Grew subscription revenue and reduced operating costs after the merger</h3>
+              <p>I backed moving upstream energy products onto a shared subscription platform.</p>
               <Link className="inline-link" href="/biography/#sp-global">S&amp;P Global transformation <span aria-hidden="true">↗</span></Link>
             </div>
             <figure className="consolidation" aria-label="Legacy platforms consolidated into one subscription platform">
