@@ -1,0 +1,27 @@
+{
+  "name": "iamkash-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "npm run assets && next build",
+    "assets": "node scripts/prepare-next-assets.mjs",
+    "dev": "npm run assets && next dev --hostname 127.0.0.1",
+    "build:legacy": "node scripts/build-vendor.mjs",
+    "postbuild": "node scripts/finish-next-export.mjs"
+  },
+  "dependencies": {
+    "gsap": "3.13.0",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.187.0",
+    "esbuild": "0.28.2",
+    "typescript": "7.0.2"
+  }
+}
